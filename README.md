@@ -1,13 +1,14 @@
 #  Lrclib Lyric Generator (Studio LRC Precision Generator)
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-blue.svg)](https://ashrafff4.github.io/lrclib-lyric-generator/)
+**Live Demo:**[LRCLIB-LYRIC GENERATOR](https://ashrafff4.github.io/lrclib-lyric-generator/)
+
+
 [![MusicBrainz API](https://img.shields.io/badge/API-MusicBrainz-orange.svg)](https://musicbrainz.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-A modern, fast, and sleek browser-based web application built to generate synchronized `.lrc` (lyric) files in real time. Featuring a glassmorphic UI, local ID3 audio tag reading, MusicBrainz API lookup, line-by-line live timestamping, dot-marker insertions, and instant audio rewind controls.
 
-**Live Demo:** [https://ashrafff4.github.io/lrclib-lyric-generator/](https://ashrafff4.github.io/lrclib-lyric-generator/)
+A modern, fast, and sleek browser-based web application built to generate synchronized `.lrc` (lyric) files in real time. Featuring a glassmorphic UI, local ID3 audio tag reading, MusicBrainz API lookup, line-by-line live timestamping, dot-marker insertions, and instant audio rewind controls.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/801352a1-b75c-4d6d-a536-392f3d3b3379" alt="Lrclib Lyric Generator Screenshot" width="100%" />
